@@ -1,4 +1,3 @@
-# coffee-vending-sales-analysis
 # Coffee Vending Sales Analysis
 
 ## Business question
@@ -13,7 +12,11 @@ Excel for the web, SQL Server Management Studio (SSMS), and Power BI.
 
 ## Progress
 - [x] Defined the business question and identified the dataset
-- [ ] Built the first Excel sales summary
+- [x] Built the first Excel sales summary
 - [ ] Combined and checked both CSV files
 - [ ] Wrote and verified the SQL queries
 - [ ] Built the Power BI report and documented the findings
+
+## Findings
+
+In `index_1.csv`, Americano with Milk ranked first in both total sales and purchase count, bringing in **25,269.12** across **824 purchases**.
