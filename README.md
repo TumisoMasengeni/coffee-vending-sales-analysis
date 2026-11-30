@@ -19,7 +19,7 @@ Excel for the web, SQL Server Management Studio (SSMS), and Power BI.
 
 ## Findings
 
-- In `index_1.csv`, Americano with Milk ranked first in both total sales and purchase count, bringing in **25,269.12** across **824 purchases**.
+- In index_1.csv, Latte generated the most sales value (27,866.30), while Americano with Milk was purchased most often (824 purchases).
 - VLOOKUP Formula for category column : =VLOOKUP(F2,CoffeeLookUp!$A$2:$B$20,2,FALSE)
 - Hot Chocolate accounted for approximately 16% of total sales value in index_1.csv.
 
