@@ -43,6 +43,15 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 
 - The vending machine recorded its highest purchase count between 10:00 and 10:59, with 349 purchases across the reporting period.
 
+
+### Payment method analysis
+
+- Card payments accounted for approximately 97.55% of all purchases (3,547 transactions).
+- Card payments generated 112,245.58 in revenue.
+- Cash payments accounted for approximately 2.45% of purchases (89 transactions).
+- Cash transactions had a higher average transaction value (35.80) compared with card transactions (31.65).
+
+
 ## Excel analysis
 
 The following Excel techniques were used:
