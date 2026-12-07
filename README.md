@@ -35,6 +35,10 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 - Americano with Milk recorded the highest purchase count (824 purchases).
 - Hot Chocolate accounted for approximately 16% of total sales value in `index_1.csv`.
 
+### Monthly sales performance
+
+- October 2024 recorded the highest monthly sales, generating 13,891.16 across 426 purchases.
+
 ### Purchasing behaviour
 
 - The vending machine recorded its highest purchase count between 10:00 and 10:59, with 349 purchases across the reporting period.
