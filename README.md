@@ -1,33 +1,69 @@
+
 # Coffee Vending Sales Analysis
 
 ## Business question
-Which drinks sell most, when is the vending machine busiest, and which
-drinks should the operator prioritise when restocking?
+
+Which drinks sell most, when is the vending machine busiest, and which drinks should the operator prioritise when restocking?
 
 ## Data source
+
 [Coffee Sales on Kaggle](https://www.kaggle.com/datasets/ihelon/coffee-sales)
 
 ## Tools
-Excel for the web, SQL Server Management Studio (SSMS), and Power BI.
+
+- Microsoft Excel
+- Microsoft SQL Server Management Studio (SSMS)
+- Power BI
+- GitHub
 
 ## Progress
+
 - [x] Defined the business question and identified the dataset
 - [x] Built the first Excel sales summary
-- [ ] Combined and checked both CSV files
-- [ ] Wrote and verified the SQL queries
-- [ ] Built the Power BI report and documented the findings
+- [x] Checked date ranges and identified overlap between CSV files
+- [ ] Checked duplicate transactions across overlapping dates
+- [ ] Combined and prepared both CSV files
+- [ ] Completed SQL analysis queries
+- [ ] Built the Power BI report
+- [ ] Documented final business recommendations
 
 ## Findings
 
-- In index_1.csv, Latte generated the most sales value (27,866.30), while Americano with Milk was purchased most often (824 purchases).
-- VLOOKUP Formula for category column : =VLOOKUP(F2,CoffeeLookUp!$A$2:$B$20,2,FALSE)
-- Hot Chocolate accounted for approximately 16% of total sales value in index_1.csv.
+### Sales performance
+
+- In `index_1.csv`, Latte generated the highest sales value (27,866.30).
+- Americano with Milk recorded the highest purchase count (824 purchases).
+- Hot Chocolate accounted for approximately 16% of total sales value in `index_1.csv`.
+
+### Purchasing behaviour
+
 - The vending machine recorded its highest purchase count between 10:00 and 10:59, with 349 purchases across the reporting period.
+
+## Excel analysis
+
+The following Excel techniques were used:
+
+- PivotTables to summarise sales by coffee name.
+- Purchase counts to identify popular drinks.
+- VLOOKUP to assign drink categories.
+
+Category lookup formula:
+
+`=VLOOKUP(F2,CoffeeLookup!$A$2:$B$20,2,FALSE)`
+
 ## Data preparation
 
-- The first version of the analysis uses the 3,636 sales records in `index_1`.
-- The pasted Excel data had 20 trailing blank rows, which are excluded from the import.
-- `index_2` overlaps with `index_1` from 8 February to 23 March 2025. Before combining the files, check the original timestamps and compare transactions on the shared dates.
+- The initial analysis uses the 3,636 sales records in `index_1.csv`.
+- The pasted Excel data contained 20 trailing blank rows, which were excluded from the import.
+- `index_2.csv` overlaps with `index_1.csv` from 8 February to 23 March 2025.
+- Duplicate transactions across the overlapping dates must be checked before combining the files.
+- The initial SQL analysis uses `index_1.csv` independently.
 
-  
+## SQL analysis
+
+SQL queries developed so far:
+
+- Sales and purchase totals by drink.
+- Hourly purchase analysis.
+- Monthly sales analysis (in progress).
 
