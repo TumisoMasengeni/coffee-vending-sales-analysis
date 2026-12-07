@@ -23,7 +23,7 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 - [x] Checked date ranges and identified overlap between CSV files
 - [ ] Checked duplicate transactions across overlapping dates
 - [ ] Combined and prepared both CSV files
-- [ ] Completed SQL analysis queries
+- [x] Completed SQL analysis queries
 - [ ] Built the Power BI report
 - [ ] Documented final business recommendations
 
