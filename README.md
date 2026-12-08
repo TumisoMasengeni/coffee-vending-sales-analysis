@@ -59,6 +59,14 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 - Latte also generated the highest cash revenue, totalling 991.00.
 - The results show that the most frequently purchased drink does not always generate the highest revenue.
 
+  ### Sales by day of the week
+
+- Tuesday was the busiest day, recording 585 purchases.
+- Tuesday also generated the highest revenue at 18,637.38.
+- Sunday recorded the lowest purchase count, with 434 purchases.
+- Sunday generated the lowest revenue at 13,858.06.
+- Weekday sales were generally stronger than weekend sales.
+
 
 ## Excel analysis
 
