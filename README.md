@@ -51,6 +51,14 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 - Cash payments accounted for approximately 2.45% of purchases (89 transactions).
 - Cash transactions had a higher average transaction value (35.80) compared with card transactions (31.65).
 
+### Drink preferences by payment method
+
+- Americano with Milk was the most purchased drink among card customers, with 809 purchases.
+- Latte generated the highest revenue among card purchases, totalling 26,875.30.
+- Latte was the most purchased drink among cash customers, with 25 purchases.
+- Latte also generated the highest cash revenue, totalling 991.00.
+- The results show that the most frequently purchased drink does not always generate the highest revenue.
+
 
 ## Excel analysis
 
