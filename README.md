@@ -74,6 +74,12 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 - Americano with Milk had the highest purchase count (824), with an average transaction value of 33.67.
 - The results show that the most popular drink does not necessarily have the highest average transaction value.
 
+### Overall sales performance
+
+- The dataset contained 3,636 transactions.
+- Total revenue generated was 115,431.58.
+- The average transaction value was approximately 31.75.
+
 
 ## Excel analysis
 
