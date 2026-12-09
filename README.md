@@ -67,6 +67,13 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 - Sunday generated the lowest revenue at 13,858.06.
 - Weekday sales were generally stronger than weekend sales.
 
+### Average transaction value by drink
+
+- Hot Chocolate recorded the highest average transaction value at approximately 36.07.
+- Espresso recorded the lowest average transaction value at approximately 21.00.
+- Americano with Milk had the highest purchase count (824), with an average transaction value of 33.67.
+- The results show that the most popular drink does not necessarily have the highest average transaction value.
+
 
 ## Excel analysis
 
