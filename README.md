@@ -21,7 +21,7 @@ Which drinks sell most, when is the vending machine busiest, and which drinks sh
 - [x] Defined the business question and identified the dataset
 - [x] Built the first Excel sales summary
 - [x] Checked date ranges and identified overlap between CSV files
-- [ ] Checked duplicate transactions across overlapping dates
+- [x] Checked duplicate transactions across overlapping dates
 - [ ] Combined and prepared both CSV files
 - [x] Completed SQL analysis queries
 - [ ] Built the Power BI report
